@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD Candidate in Finance at Durham University.
+I am a Postdoctoral Research Fellow at the National Academy of Development, Lingnan College, Sun Yat-sen University. I received my PhD in Finance from Durham University.
 
 My research interests include corporate finance, financial intermediation, politics and finance, and financial technology.
 
@@ -18,8 +18,8 @@ I hold two master's degrees from the University of St Andrews (MSc in Money, Ban
 ---
 
 **Contact**  
-Email: bingzhi.zhang@durham.ac.uk  
-Durham University Business School  
-Mill Hill Lane  
-Durham DH1 3LB  
-United Kingdom
+Email: [zhangbzh26@mail.sysu.edu.cn](mailto:zhangbzh26@mail.sysu.edu.cn)  
+National Academy of Development  
+Lingnan College, Sun Yat-sen University  
+135 Xingang West Road, Haizhu District  
+Guangzhou 510275, China
