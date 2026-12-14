@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Bingzhi Zhang"
 title_separator          : "-"
 name                     : &name "Bingzhi Zhang"
-description              : &description "Academic website of Bingzhi Zhang, PhD Candidate in Finance at Durham University"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Personal academic website of Bingzhi Zhang. He is a Postdoctoral Research Fellow at the National Academy of Development, Lingnan College, Sun Yat-sen University. His research focuses on corporate finance, financial intermediation, politics and finance, and financial technology."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://Bingzhi-Zhang.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
